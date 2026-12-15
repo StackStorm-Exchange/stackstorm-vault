@@ -1,0 +1,16 @@
+---
+name: list
+runner_type: python-script
+description: "List values from Vault path"
+enabled: true
+entry_point: "list.py"
+parameters:
+  profile_name:
+    description: "The profile to use to run this action."
+    type: "string"
+    required: false
+  path:
+    type: string
+    description: "Path to list from Vault"
+    required: true
+    position: 0

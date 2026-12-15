@@ -2,7 +2,7 @@
 ref: vault
 name: vault
 description: StackStorm pack integration with HashiCorp Vault
-version: 3.0.0
+version: 3.1.0
 python_versions:
   - "3"
 author: steve.neuharth
