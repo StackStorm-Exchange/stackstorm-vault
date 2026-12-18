@@ -1,5 +1,10 @@
 # Change Log
 
+## 3.1.0
+
+- Added list action.
+- Added read_field action to return a single field of a secret.
+
 ## 3.0.0
 
 - Removed pinning of hvac to support Python version >= 3.9 and add the sys.wrap/sys.unwrap methods.
