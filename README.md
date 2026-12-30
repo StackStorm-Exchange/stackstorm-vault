@@ -122,6 +122,15 @@ _Read a kv value from Vault server_
 | `version` | string | True | default | _The version of the kv *data*_ |
 
 
+### read_lead
+_Read a single field of a secret from Vault server. The other fields never leave the action._
+| Parameter | Type | Required | Secret | Description |
+|---|---|---|---|---|
+| `profile_name` | string | False | default | _The profile to use to run this action._ |
+| `path` | string | True | default | _Key to read from Vault_ |
+| `field` | string | True | default | _Field of the secret to return_ |
+
+
 ### revoke_token
 _Revoke a token and all its child tokens._
 | Parameter | Type | Required | Secret | Description |
